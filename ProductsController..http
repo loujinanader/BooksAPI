@@ -1,0 +1,6 @@
+@ProductsController__HostAddress = http://localhost:5015
+
+GET {{ProductsController__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
